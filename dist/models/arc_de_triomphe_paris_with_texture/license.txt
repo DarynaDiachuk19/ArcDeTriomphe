@@ -1,0 +1,11 @@
+Model Information:
+* title:	Arc de Triomphe, Paris (with texture)
+* source:	https://sketchfab.com/3d-models/arc-de-triomphe-paris-with-texture-f5096afb1a3345e2bf1a82231d9f89c4
+* author:	HoangHiepVu (https://sketchfab.com/HoangHiepVu)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Arc de Triomphe, Paris (with texture)" (https://sketchfab.com/3d-models/arc-de-triomphe-paris-with-texture-f5096afb1a3345e2bf1a82231d9f89c4) by HoangHiepVu (https://sketchfab.com/HoangHiepVu) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
